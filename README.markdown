@@ -1,5 +1,3 @@
-# README (1)
-
 # 🎮 ANGRY BIRDS - JET STRIKE
 
 ---
